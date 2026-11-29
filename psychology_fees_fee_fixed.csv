@@ -1,0 +1,499 @@
+ID_PATIENT,AGE,GENDER,DISORDER,SEVERITY_SCORE,SESSIONS_PER_MONTH,THERAPY_DURATION_MONTHS,HOSPITAL_STAY_DAYS,MEDICATION,FEE_AMOUNT
+1355,54.0,  Male ,ocd,7.0,3,4,10.0,yes,3357
+1298,45.0,Female  ,ANXIETY,7.0,1,5,3.0,No  ,1940
+1301,56.0,Female  ,Bipolar  ,10.0,4,4,5.0,  No ,2600
+1426,23.0,Female,Bipolar  ,1.0,6,4,11.0,yes,3621
+1322,29.0,Female,ANXIETY,7.0,7,18,3.0,no,3283
+1166,46.0,Female,Anxiety  ,4.0,8,8,10.0,Yes,3778
+1259,38.0,FEMALE,  Depression ,4.0,8,19,8.0,YES,4329
+1153,43.0,Male  ,Anxiety,6.0,7,16,9.0,no,3907
+1415,42.0,  Male ,OCD,5.0,6,14,9.0,YES,3957
+1257,23.0,  Male ,OCD,6.0,1,17,8.0,no,2965
+1177,69.0,  Male ,Depression  ,4.0,7,24,3.0,no,3311
+1270,67.0,Male,OCD,1.0,8,23,11.0,  Yes ,4520
+1068,28.0,Female,OCD,10.0,1,8,6.0,YES,2737
+1471,36.0,male,  Anxiety ,7.0,3,16,9.0,No  ,3367
+1380,30.0,  Male ,  OCD ,6.0,8,5,12.0,no,4235
+1002,50.0,male,depression,5.0,7,22,9.0,no,4252
+1384,,male,Anxiety  ,5.0,5,8,4.0,No  ,2509
+1487,69.0,MALE,OCD  ,1.0,4,3,4.0,  No ,1993
+1420,20.0,MALE,Bipolar,1.0,8,18,8.0,,3701
+1425,25.0,Female  ,OCD,4.0,4,22,3.0,no,2836
+1176,37.0,MALE,  OCD ,8.0,5,17,4.0,Yes,3619
+1104,49.0,Male  ,BIPOLAR,2.0,5,17,8.0,No,3274
+1266,35.0,FEMALE,ANXIETY,1.0,5,9,9.0,Yes  ,3338
+1466,63.0,Male,  OCD ,10.0,2,6,12.0,,3358
+1174,47.0,female,OCD,7.0,1,16,12.0,No,3485
+1019,24.0,female,  Bipolar ,7.0,1,6,13.0,yes,3645
+1388,48.0,Female,Anxiety  ,10.0,4,9,14.0,Yes  ,4316
+1267,25.0,  Female ,anxiety,9.0,4,19,7.0,Yes  ,3759
+1056,65.0,FEMALE,  OCD ,7.0,3,9,11.0,yes,3760
+1147,22.0,Female  ,Anxiety  ,1.0,2,4,11.0,No,2761
+1483,26.0,Male,BIPOLAR,1.0,8,22,14.0,No  ,4650
+1130,40.0,MALE,DEPRESSION,4.0,4,14,11.0,Yes,4030
+1195,55.0,  Male ,  Depression ,8.0,7,3,5.0,yes,3436
+1066,18.0,male,DEPRESSION,2.0,6,11,,  No ,3460
+1334,48.0,FEMALE,bipolar,9.0,3,9,3.0,  No ,2528
+1338,33.0,Female  ,DEPRESSION,3.0,5,4,14.0,Yes,3813
+1283,47.0,Male,Bipolar  ,8.0,8,3,8.0,,3593
+1409,57.0,Female,ocd,5.0,4,13,8.0,No,3134
+1419,18.0,Female,Bipolar,3.0,8,1,5.0,no,2872
+1078,61.0,Female  ,OCD,1.0,8,22,8.0,Yes  ,4152
+1470,26.0,Male,Anxiety  ,9.0,2,5,6.0,no,2425
+1021,60.0,male,Bipolar  ,3.0,8,11,2.0,YES,3050
+1090,51.0,female,ocd,1.0,5,4,6.0,  Yes ,2870
+1379,54.0,Female,ocd,7.0,7,18,8.0,no,3910
+1485,63.0,Male,OCD  ,6.0,5,13,1.0,NO,2472
+1204,52.0,MALE,OCD,3.0,6,9,7.0,No  ,3042
+1194,19.0,FEMALE,Anxiety  ,6.0,1,6,9.0,no,2679
+1233,,  Female ,OCD,4.0,5,16,2.0,No  ,2602
+1484,31.0,  Male ,OCD  ,1.0,1,10,8.0,  Yes ,2690
+1389,23.0,female,Anxiety  ,3.0,7,10,13.0,YES,4173
+1180,30.0,  Male ,  Bipolar ,7.0,3,17,4.0,no,2858
+1268,32.0,MALE,Depression,4.0,6,15,11.0,  No ,3801
+1446,47.0,FEMALE,,10.0,4,7,11.0,NO,3597
+1200,24.0,Male,Depression  ,1.0,1,16,13.0,no,3184
+1222,57.0,MALE,  OCD ,6.0,2,8,5.0,Yes  ,2743
+1029,42.0,Female  ,  Bipolar ,3.0,6,19,6.0,yes,3532
+1161,47.0,Female,ANXIETY,6.0,8,15,3.0,Yes,3696
+1184,63.0,  Male ,bipolar,5.0,5,15,10.0,  No ,3580
+1025,55.0,  Female ,Bipolar  ,8.0,8,21,1.0,no,3623
+1215,32.0,FEMALE,OCD,1.0,3,6,11.0,NO,2871
+1155,49.0,Female,,6.0,7,1,10.0,Yes  ,3824
+1359,61.0,FEMALE,OCD,9.0,4,1,13.0,  No ,3485
+1142,52.0,Female  ,ocd,2.0,5,18,7.0,No  ,3282
+1391,23.0,  Female ,  Anxiety ,,8,22,7.0,Yes  ,4407
+1432,34.0,Male,  Depression ,6.0,6,9,7.0,Yes,3454
+1101,53.0,  Male ,depression,7.0,4,17,9.0,no,3725
+1447,38.0,Male,BIPOLAR,10.0,7,11,1.0,  No ,3068
+1226,25.0,Male,ocd,8.0,3,18,5.0,NO,2881
+1281,57.0,  Female ,OCD,3.0,4,23,14.0,No,4300
+1287,67.0,FEMALE,Anxiety,6.0,7,11,0.0,Yes  ,2859
+1033,44.0,female,anxiety,8.0,7,11,14.0,Yes  ,4760
+1319,26.0,FEMALE,bipolar,2.0,7,20,5.0,No  ,3340
+1311,65.0,  Male ,Anxiety,7.0,4,20,11.0,YES,4141
+1418,62.0,Female  ,ANXIETY,6.0,4,24,1.0,NO,2821
+1181,55.0,  Male ,OCD  ,7.0,6,8,6.0,No,3276
+1250,55.0,Male  ,Bipolar  ,5.0,8,20,10.0,NO,4493
+1412,20.0,  Male ,Anxiety  ,2.0,8,10,10.0,Yes  ,4150
+1277,67.0,  Female ,  Depression ,7.0,7,5,8.0,  Yes ,3919
+1067,23.0,Male  ,ocd,4.0,7,14,7.0,NO,3532
+1085,27.0,male,bipolar,4.0,8,18,10.0,YES,4499
+1041,42.0,male,  Depression ,3.0,8,15,13.0,No  ,4323
+1110,34.0,female,Anxiety  ,,7,17,8.0,Yes  ,4272
+1210,63.0,male,Anxiety,10.0,3,4,5.0,  No ,2585
+1042,29.0,Female  ,  Depression ,9.0,6,15,0.0,Yes,3051
+1410,47.0,Female  ,Bipolar,7.0,8,9,3.0,  Yes ,3301
+1260,35.0,female,ANXIETY,10.0,2,18,1.0,Yes,2637
+1213,21.0,female,Depression  ,5.0,8,8,8.0,NO,3467
+1252,29.0,FEMALE,anxiety,3.0,7,24,2.0,No,3268
+1302,31.0,Male,Bipolar,3.0,4,12,11.0,yes,3586
+1304,59.0,FEMALE,ANXIETY,6.0,5,6,10.0,No  ,3546
+1070,53.0,female,Bipolar  ,7.0,2,21,2.0,  No ,2732
+1015,43.0,male,Bipolar  ,9.0,5,10,14.0,Yes,4551
+1480,67.0,Female,Anxiety  ,3.0,6,17,3.0,No,2908
+1265,69.0,  Male ,  Bipolar ,10.0,6,16,5.0,YES,3699
+1392,53.0,male,bipolar,2.0,5,23,0.0,Yes  ,2744
+1468,64.0,Female,ANXIETY,1.0,8,3,6.0,  Yes ,3144
+1232,57.0,  Female ,OCD,1.0,7,19,2.0,yes,3350
+1406,49.0,  Female ,BIPOLAR,9.0,3,3,2.0,No  ,2216
+1013,65.0,  Female ,OCD  ,10.0,8,13,13.0,No,4673
+1430,59.0,  Female ,  Depression ,1.0,8,23,7.0,YES,3971
+1189,42.0,FEMALE,OCD  ,7.0,8,16,1.0,No  ,3227
+1151,61.0,Male  ,Depression,4.0,8,6,8.0,YES,3731
+1323,33.0,FEMALE,bipolar,9.0,1,12,8.0,YES,3190
+1038,50.0,Male,Anxiety,8.0,4,12,5.0,No,2873
+1493,61.0,Male,ocd,7.0,7,13,4.0,  Yes ,3657
+1003,53.0,Female,depression,7.0,3,20,4.0,  No ,2876
+1026,31.0,Male,anxiety,3.0,1,2,13.0,YES,3207
+1462,35.0,Male  ,Anxiety,4.0,3,2,10.0,No,2699
+1121,40.0,male,  OCD ,5.0,5,6,2.0,no,2503
+1385,30.0,  Male ,bipolar,10.0,3,8,12.0,yes,3777
+1396,34.0,Female  ,bipolar,9.0,8,24,,  No ,4668
+1440,57.0,female,Bipolar,7.0,1,12,4.0,no,2404
+1479,50.0,MALE,BIPOLAR,6.0,6,2,10.0,no,3448
+1404,52.0,Female  ,  OCD ,3.0,6,5,10.0,Yes  ,3639
+1228,66.0,Female,depression,4.0,5,24,9.0,Yes  ,4053
+1375,40.0,MALE,depression,8.0,6,14,4.0,no,3191
+1201,39.0,Female,BIPOLAR,6.0,4,20,10.0,yes,4032
+1489,48.0,female,Depression  ,5.0,2,4,12.0,Yes  ,3307
+1054,42.0,  Male ,anxiety,5.0,6,10,5.0,  No ,2888
+1118,68.0,  Male ,  Anxiety ,5.0,5,20,4.0,no,3094
+1459,53.0,Male,  Bipolar ,8.0,7,15,12.0,  Yes ,4708
+1162,28.0,FEMALE,  OCD ,8.0,8,17,14.0,Yes  ,5155
+1276,44.0,Female,  Bipolar ,2.0,3,1,12.0,yes,3078
+1331,65.0,  Male ,depression,7.0,3,7,6.0,  No ,2625
+1408,27.0,FEMALE,OCD  ,1.0,8,3,13.0,No,3634
+1452,23.0,female,ANXIETY,9.0,5,13,7.0,  Yes ,3784
+1008,29.0,male,DEPRESSION,2.0,5,2,2.0,  No ,1993
+1333,27.0,MALE,Depression  ,3.0,8,16,4.0,Yes  ,3678
+1341,57.0,Male  ,Bipolar,10.0,7,20,4.0,Yes  ,4143
+1132,30.0,FEMALE,OCD,8.0,4,15,12.0,NO,3699
+1336,52.0,MALE,  OCD ,10.0,7,8,0.0,No,2903
+1353,18.0,FEMALE,  Depression ,3.0,2,10,2.0,No,1944
+1115,38.0,MALE,Anxiety,5.0,6,23,6.0,Yes,3806
+1442,63.0,MALE,anxiety,2.0,6,1,3.0,  No ,2259
+1069,68.0,female,DEPRESSION,2.0,7,19,1.0,Yes,3244
+1217,62.0,Female  ,Bipolar,5.0,3,12,14.0,Yes,3869
+1476,29.0,  Female ,  Bipolar ,4.0,5,18,14.0,Yes  ,4608
+1346,51.0,MALE,Anxiety  ,6.0,1,21,0.0,Yes  ,2469
+1328,23.0,Male  ,anxiety,5.0,3,8,6.0,No,2551
+1179,29.0,Male  ,ocd,5.0,5,3,5.0,  Yes ,2777
+1424,,Female  ,Anxiety,7.0,1,14,7.0,  Yes ,3059
+1450,49.0,FEMALE,Anxiety,5.0,5,12,3.0,  No ,2581
+1071,63.0,  Female ,OCD,3.0,1,11,12.0,YES,3195
+1417,64.0,Male  ,Anxiety  ,4.0,3,16,3.0,No,2498
+1463,22.0,female,DEPRESSION,6.0,7,11,10.0,No,3988
+1156,65.0,female,BIPOLAR,,6,2,6.0,NO,2709
+1135,60.0,  Male ,depression,5.0,5,12,,yes,4142
+1193,20.0,Male  ,Depression  ,8.0,4,21,0.0,Yes  ,3172
+1011,32.0,Female,bipolar,2.0,1,19,11.0,  Yes ,3542
+1285,,  Female ,OCD,5.0,1,7,5.0,NO,2087
+1018,59.0,FEMALE,  Anxiety ,2.0,2,18,10.0,,3057
+1490,23.0,FEMALE,OCD  ,10.0,5,11,6.0,no,3310
+1237,62.0,Male,anxiety,2.0,2,9,7.0,no,2317
+1305,53.0,Female  ,  OCD ,8.0,4,5,6.0,Yes,3165
+1354,57.0,Male,Anxiety  ,8.0,2,6,6.0,Yes  ,2953
+1120,48.0,Female  ,Anxiety  ,10.0,7,16,0.0,NO,3194
+1343,30.0,female,Bipolar  ,10.0,3,24,10.0,  Yes ,4230
+1397,47.0,male,Bipolar,9.0,1,20,2.0,No,2471
+1172,51.0,  Male ,OCD,2.0,4,17,0.0,Yes,2507
+1290,,Male  ,DEPRESSION,1.0,1,12,5.0,yes,2397
+1224,65.0,Female  ,Bipolar,7.0,5,7,4.0,  No ,2568
+1030,44.0,  Male ,ocd,4.0,2,24,5.0,YES,3225
+1269,22.0,FEMALE,Bipolar,5.0,2,1,13.0,  No ,3097
+1143,18.0,Male,  Bipolar ,,4,10,8.0,yes,3150
+1199,65.0,Male,Bipolar  ,2.0,4,23,1.0,No  ,2688
+1345,39.0,  Male ,DEPRESSION,4.0,3,12,6.0,No,2613
+1370,65.0,  Female ,Anxiety  ,1.0,8,13,3.0,NO,2964
+1305,53.0,Female  ,  OCD ,8.0,4,5,6.0,Yes,3165
+1107,52.0,Female,OCD,4.0,3,10,13.0,YES,3756
+1095,30.0,Female,ocd,9.0,7,7,9.0,  No ,3936
+1241,68.0,  Male ,,9.0,1,12,5.0,NO,2617
+1245,43.0,female,  OCD ,6.0,3,24,12.0,Yes  ,4335
+1308,55.0,FEMALE,depression,9.0,8,20,14.0,No  ,5012
+1292,65.0,male,  Bipolar ,8.0,4,5,9.0,No  ,3235
+1004,64.0,FEMALE,OCD,7.0,8,3,10.0,no,3622
+1043,61.0,Female,  Depression ,6.0,3,10,0.0,  Yes ,2389
+1164,66.0,MALE,OCD  ,4.0,1,10,10.0,yes,3206
+1400,45.0,FEMALE,DEPRESSION,8.0,2,16,12.0,  No ,3601
+1171,68.0,Female,OCD,,8,16,1.0,no,2888
+1444,28.0,Male  ,ocd,,2,18,3.0,No  ,2811
+1091,20.0,male,  Anxiety ,5.0,1,1,7.0,yes,2483
+1373,26.0,Female  ,  Depression ,4.0,2,15,14.0,Yes,4086
+1284,48.0,female,OCD,10.0,7,6,6.0,yes,3638
+1173,48.0,  Female ,Bipolar,10.0,3,1,6.0,no,2585
+1236,25.0,FEMALE,Anxiety,6.0,5,14,7.0,NO,3397
+1437,33.0,Female  ,  Depression ,10.0,8,18,10.0,no,4469
+1231,47.0,Male  ,  Anxiety ,10.0,1,19,10.0,Yes,3819
+1306,53.0,Male  ,Bipolar  ,10.0,5,20,1.0,no,3189
+1321,42.0,MALE,OCD,4.0,6,5,2.0,  Yes ,2663
+1014,18.0,  Male ,DEPRESSION,1.0,3,10,11.0,yes,3393
+1395,41.0,Female,BIPOLAR,7.0,2,1,0.0,no,1843
+1223,59.0,  Male ,  Bipolar ,9.0,7,24,3.0,Yes  ,3979
+1439,61.0,FEMALE,  Anxiety ,9.0,8,8,1.0,NO,2862
+1229,33.0,FEMALE,  Depression ,6.0,6,12,11.0,No,3866
+1183,68.0,Male  ,DEPRESSION,8.0,8,15,8.0,no,3946
+1500,37.0,male,anxiety,3.0,2,17,5.0,Yes,2902
+1158,47.0,  Male ,  OCD ,3.0,4,19,14.0,yes,4264
+1206,40.0,MALE,depression,3.0,3,3,,no,1839
+1473,43.0,Female  ,ocd,5.0,7,11,,No,3627
+1227,39.0,  Female ,Anxiety,3.0,6,9,2.0,Yes,2853
+1007,61.0,Female  ,anxiety,5.0,4,15,1.0,no,2262
+1109,49.0,male,DEPRESSION,7.0,8,7,9.0,No,3791
+1315,50.0,MALE,  Depression ,2.0,8,13,9.0,Yes,4059
+1055,60.0,Female  ,anxiety,4.0,4,19,2.0,No,2771
+1340,67.0,Male  ,Bipolar,9.0,5,12,4.0,No,2976
+1036,59.0,Male  ,BIPOLAR,5.0,4,5,12.0,yes,3651
+1175,21.0,MALE,OCD,2.0,1,8,6.0,  Yes ,2474
+1474,51.0,Male,Bipolar  ,4.0,8,24,3.0,  Yes ,3931
+1100,63.0,MALE,Anxiety,,5,21,,YES,3282
+1216,53.0,male,DEPRESSION,10.0,1,9,6.0,yes,2912
+1429,24.0,Male  ,depression,8.0,6,24,2.0,Yes,3641
+1113,37.0,  Male ,OCD,1.0,7,17,14.0,NO,4132
+1280,64.0,FEMALE,,2.0,5,11,2.0,Yes  ,2569
+1129,47.0,female,Anxiety,8.0,7,20,14.0,  Yes ,4985
+1282,56.0,  Female ,  Depression ,2.0,5,20,4.0,no,3160
+1372,20.0,  Male ,  Depression ,1.0,7,20,7.0,No  ,3472
+1218,36.0,male,ocd,10.0,7,12,6.0,  No ,3623
+1416,67.0,  Male ,Depression,10.0,1,13,3.0,NO,2407
+1465,34.0,  Male ,Depression,3.0,7,11,6.0,yes,3412
+1348,27.0,Female,  OCD ,1.0,8,17,13.0,yes,4604
+1148,52.0,FEMALE,OCD,6.0,4,14,12.0,no,3621
+1377,31.0,male,OCD  ,8.0,7,10,10.0,YES,4339
+1024,,  Female ,OCD,6.0,2,9,12.0,yes,3608
+1099,49.0,Female,Anxiety,9.0,4,10,2.0,Yes,2846
+1190,,male,DEPRESSION,4.0,3,1,13.0,NO,3151
+1119,38.0,  Male ,Depression,4.0,2,8,12.0,No  ,2984
+1453,41.0,Female  ,Bipolar,8.0,7,1,10.0,Yes  ,3844
+1495,27.0,  Male ,Depression  ,9.0,7,24,13.0,yes,5377
+1356,60.0,Male,Bipolar,6.0,8,13,5.0,  Yes ,3741
+1145,43.0,Male,  Bipolar ,9.0,6,6,9.0,yes,3863
+1061,31.0,Female,anxiety,5.0,7,8,13.0,Yes  ,4501
+1313,33.0,male,depression,3.0,3,3,5.0,NO,2118
+1366,63.0,Female,DEPRESSION,10.0,4,19,10.0,Yes  ,4267
+1382,27.0,Female,  Depression ,6.0,1,8,0.0,yes,1985
+1152,61.0,MALE,  Anxiety ,9.0,8,23,2.0,  No ,3623
+1187,57.0,male,ocd,10.0,6,10,4.0,Yes,3595
+1170,63.0,Female,Anxiety  ,2.0,1,13,5.0,No  ,2439
+1012,63.0,male,  Depression ,3.0,5,5,4.0,Yes,2642
+1347,22.0,Female  ,OCD,4.0,4,11,13.0,NO,3658
+1332,42.0,Female,Anxiety,1.0,7,13,6.0,NO,3099
+1286,40.0,female,Bipolar  ,,6,16,2.0,  No ,2926
+1182,19.0,Male  ,Bipolar,1.0,3,9,4.0,  No ,2221
+1127,67.0,Male,anxiety,7.0,5,7,3.0,  Yes ,2853
+1205,55.0,Male  ,anxiety,8.0,3,1,12.0,No  ,3141
+1295,30.0,Female  ,  Anxiety ,2.0,7,17,14.0,  No ,4448
+1128,25.0,female,Anxiety,5.0,6,16,12.0,Yes  ,4434
+1365,56.0,Female,Anxiety  ,9.0,7,19,10.0,yes,4625
+1167,20.0,Female,depression,4.0,4,10,13.0,no,3604
+1058,50.0,female,Depression  ,10.0,8,12,9.0,Yes  ,4284
+1387,33.0,male,Anxiety,4.0,2,10,12.0,YES,3519
+1131,36.0,MALE,ocd,3.0,7,4,9.0,  No ,3197
+1478,47.0,female,Depression  ,1.0,6,21,1.0,YES,3186
+1238,39.0,  Female ,  OCD ,1.0,8,11,6.0,No,3107
+1075,43.0,Female  ,anxiety,10.0,6,22,2.0,NO,3183
+1244,50.0,male,Depression  ,1.0,1,18,,  No ,3265
+1378,,FEMALE,DEPRESSION,1.0,4,13,6.0,no,2753
+1307,34.0,MALE,Depression,8.0,1,15,,Yes,2398
+1157,67.0,Male  ,DEPRESSION,6.0,8,2,8.0,  Yes ,3799
+1342,42.0,Female  ,Bipolar  ,5.0,1,9,8.0,yes,2848
+1086,44.0,Female,Bipolar,10.0,1,16,2.0,NO,2375
+1191,41.0,Female,Depression  ,9.0,6,2,1.0,NO,2496
+1040,69.0,Female  ,  Bipolar ,5.0,2,13,2.0,NO,2194
+1112,25.0,Male,depression,9.0,4,5,3.0,Yes,2699
+1383,68.0,male,Depression,7.0,8,4,13.0,No  ,4123
+1335,41.0,FEMALE,  OCD ,4.0,3,5,11.0,No,2893
+1438,24.0,Male  ,Bipolar  ,3.0,3,16,2.0,Yes,2528
+1005,48.0,  Male ,Depression  ,3.0,1,24,12.0,Yes,3766
+1351,53.0,Female  ,ocd,9.0,3,15,12.0,Yes,4139
+1105,23.0,Female,  Depression ,10.0,1,7,7.0,  Yes ,2896
+1369,60.0,Male  ,OCD  ,2.0,5,17,10.0,  Yes ,3933
+1449,31.0,male,Depression,8.0,2,17,8.0,Yes  ,3474
+1165,30.0,FEMALE,Anxiety,5.0,1,10,0.0,no,1719
+1106,21.0,  Female ,  Anxiety ,9.0,6,7,6.0,  No ,3121
+1242,18.0,Male,Anxiety,4.0,7,20,11.0,  No ,4467
+1441,57.0,Female  ,Anxiety,10.0,3,12,13.0,No,3866
+1254,28.0,male,  OCD ,8.0,7,15,10.0,Yes,4372
+1263,63.0,  Female ,ANXIETY,2.0,8,6,11.0,Yes,4078
+1399,62.0,male,  OCD ,10.0,1,15,9.0,No,2885
+1311,65.0,  Male ,Anxiety,7.0,4,20,11.0,YES,4141
+1083,68.0,female,Depression,10.0,3,15,9.0,no,3426
+1436,59.0,  Female ,bipolar,6.0,7,3,6.0,yes,3256
+1072,28.0,MALE,Anxiety  ,2.0,8,21,14.0,Yes  ,4804
+1088,62.0,Female  ,OCD,7.0,4,24,3.0,Yes  ,3607
+1065,69.0,Female,  Bipolar ,9.0,5,11,4.0,  No ,2991
+1271,29.0,Female,OCD,9.0,8,24,5.0,NO,4087
+1094,22.0,female,depression,5.0,1,16,5.0,Yes  ,2788
+1310,50.0,Male,DEPRESSION,7.0,3,23,8.0,No  ,3442
+1275,26.0,Male,Bipolar,2.0,4,20,1.0,no,2370
+1496,52.0,  Male ,Anxiety,2.0,5,7,13.0,no,3697
+1394,19.0,FEMALE,ocd,5.0,3,4,6.0,,2845
+1390,26.0,MALE,ANXIETY,2.0,3,6,3.0,No  ,1826
+1414,59.0,Female  ,Bipolar  ,5.0,3,23,12.0,No,3790
+1154,67.0,Male,  Bipolar ,3.0,3,22,5.0,No  ,2957
+1102,36.0,female,DEPRESSION,10.0,2,8,12.0,no,3394
+1341,57.0,Male  ,Bipolar,10.0,7,20,4.0,Yes  ,4143
+1006,58.0,  Male ,OCD  ,6.0,5,13,1.0,No  ,2500
+1045,62.0,Male,OCD,4.0,7,12,9.0,No  ,3600
+1114,60.0,Male  ,OCD  ,10.0,5,2,12.0,Yes  ,4157
+1221,45.0,  Female ,DEPRESSION,9.0,2,5,6.0,YES,3046
+1141,,Female,depression,8.0,8,3,9.0,Yes,4084
+1211,53.0,  Male ,  Bipolar ,6.0,3,7,6.0,Yes,2839
+1134,38.0,FEMALE,anxiety,5.0,7,11,7.0,YES,3716
+1262,67.0,MALE,Bipolar  ,9.0,3,16,5.0,Yes  ,3558
+1279,64.0,Female  ,bipolar,3.0,3,11,11.0,NO,3085
+1080,26.0,Female  ,Depression,4.0,1,9,1.0,NO,1684
+1486,41.0,Female,OCD,7.0,4,11,4.0,NO,2530
+1116,37.0,  Male ,anxiety,3.0,1,19,12.0,,3786
+1350,21.0,MALE,DEPRESSION,5.0,8,17,14.0,No,4294
+1482,37.0,male,depression,7.0,1,8,9.0,Yes,3088
+1207,22.0,female,,8.0,3,8,9.0,NO,2983
+1185,47.0,  Male ,ANXIETY,10.0,2,1,0.0,No  ,1694
+1398,66.0,  Female ,Bipolar  ,7.0,1,21,2.0,Yes,2663
+1363,54.0,female,,8.0,7,19,6.0,yes,4108
+1329,56.0,MALE,OCD,7.0,1,16,8.0,yes,3229
+1243,63.0,male,  Anxiety ,6.0,7,9,6.0,no,3190
+1401,51.0,  Male ,Bipolar  ,9.0,6,19,14.0,YES,4962
+1010,33.0,  Male ,OCD  ,2.0,2,23,4.0,  Yes ,2799
+1488,52.0,Male  ,  Anxiety ,10.0,1,8,14.0,NO,3347
+1046,49.0,MALE,,4.0,4,17,12.0,NO,3622
+1358,55.0,female,OCD,9.0,4,3,2.0,  No ,2287
+1421,48.0,male,OCD,4.0,3,11,4.0,  Yes ,2795
+1486,41.0,Female,OCD,7.0,4,11,4.0,NO,2530
+1037,54.0,FEMALE,  Bipolar ,5.0,1,10,4.0,YES,2304
+1049,41.0,  Female ,Anxiety  ,5.0,6,16,9.0,  Yes ,3858
+1299,46.0,Female  ,DEPRESSION,1.0,2,14,,Yes  ,2959
+1291,55.0,Male  ,Depression,7.0,1,9,4.0,Yes  ,2575
+1314,35.0,female,Depression  ,1.0,5,16,6.0,,2864
+1146,63.0,  Female ,OCD,8.0,4,3,11.0,  No ,3228
+1123,41.0,Male  ,OCD,7.0,7,1,11.0,YES,3900
+1368,45.0,  Female ,OCD,6.0,6,21,0.0,No  ,2946
+1337,37.0,Male,BIPOLAR,9.0,1,21,14.0,NO,4110
+1376,19.0,  Female ,  Depression ,6.0,4,9,5.0,  Yes ,3167
+1316,38.0,Female,Depression  ,9.0,8,5,7.0,no,3554
+1198,19.0,Male,bipolar,8.0,8,2,3.0,YES,3030
+1258,27.0,male,BIPOLAR,3.0,6,24,3.0,YES,3542
+1140,29.0,FEMALE,Depression  ,5.0,6,12,3.0,YES,3134
+1472,19.0,Male  ,depression,6.0,1,6,6.0,Yes  ,2648
+1422,35.0,  Male ,OCD,5.0,7,4,7.0,Yes  ,3474
+1108,38.0,  Female ,  Anxiety ,5.0,4,13,4.0,  Yes ,2827
+1009,20.0,MALE,OCD,5.0,5,22,4.0,no,3082
+1413,30.0,Male  ,DEPRESSION,4.0,2,4,1.0,  Yes ,1995
+1481,64.0,FEMALE,OCD,5.0,1,6,10.0,no,2716
+1349,56.0,FEMALE,ocd,,7,9,3.0,No,2994
+1068,28.0,Female,OCD,10.0,1,8,6.0,YES,2737
+1192,57.0,Female  ,bipolar,7.0,5,12,12.0,YES,4237
+1235,51.0,female,Anxiety,8.0,8,8,11.0,YES,4339
+1022,33.0,  Male ,  Bipolar ,4.0,8,18,4.0,YES,3740
+1477,26.0,  Female ,DEPRESSION,9.0,3,17,5.0,  Yes ,3472
+1273,28.0,FEMALE,OCD  ,10.0,4,7,1.0,,2384
+1499,45.0,male,  Bipolar ,5.0,5,13,8.0,no,3374
+1498,61.0,  Male ,OCD,10.0,1,12,1.0,Yes  ,2554
+1443,43.0,female,OCD  ,6.0,5,2,14.0,  Yes ,3927
+1079,52.0,Female  ,Depression,9.0,5,22,4.0,yes,3961
+1330,49.0,male,depression,2.0,2,17,0.0,NO,1917
+1047,23.0,MALE,Depression,1.0,8,16,12.0,Yes,4361
+1428,50.0,MALE,Bipolar,3.0,8,1,6.0,YES,3269
+1469,25.0,Female,OCD,3.0,3,12,10.0,  Yes ,3405
+1491,48.0,Male,Depression  ,2.0,1,1,13.0,YES,2802
+1461,36.0,male,Bipolar,7.0,2,12,11.0,No,3332
+1220,44.0,FEMALE,DEPRESSION,1.0,4,3,4.0,no,2076
+1456,50.0,female,  OCD ,9.0,3,17,3.0,Yes,3378
+1339,24.0,Male,Anxiety  ,10.0,5,10,9.0,yes,4013
+1250,55.0,Male  ,Bipolar  ,5.0,8,20,10.0,NO,4493
+1136,23.0,Male  ,,5.0,2,6,12.0,No  ,3046
+1202,68.0,Male  ,OCD,10.0,7,22,11.0,yes,4853
+1460,59.0,Male,depression,8.0,8,20,7.0,No,3863
+1111,29.0,MALE,OCD  ,8.0,4,13,,Yes  ,4194
+1497,,female,depression,2.0,6,9,11.0,Yes  ,3679
+1064,30.0,Male  ,  Anxiety ,5.0,8,4,9.0,yes,3779
+1293,,MALE,ANXIETY,6.0,4,5,14.0,Yes,4095
+1246,59.0,Female  ,  OCD ,1.0,7,4,12.0,No,3400
+1063,37.0,male,depression,9.0,3,23,3.0,no,3195
+1001,67.0,male,OCD,,6,5,7.0,no,3195
+1028,41.0,Male,Bipolar  ,1.0,3,17,8.0,YES,3241
+1475,,male,Bipolar,10.0,1,13,9.0,NO,3177
+1251,29.0,female,Depression  ,10.0,6,1,13.0,YES,4009
+1357,64.0,Male  ,Depression  ,7.0,6,13,10.0,no,3822
+1178,39.0,Male  ,bipolar,3.0,2,10,1.0,Yes  ,2257
+1188,46.0,Male,Bipolar,3.0,8,14,,  Yes ,3271
+1149,45.0,  Male ,bipolar,5.0,8,18,3.0,Yes  ,3797
+1240,60.0,  Male ,Bipolar  ,3.0,4,7,10.0,YES,3219
+1457,65.0,Male,  Bipolar ,6.0,4,3,11.0,yes,3470
+1454,52.0,female,  OCD ,3.0,8,11,4.0,  No ,3023
+1433,52.0,  Male ,OCD,8.0,5,17,1.0,No  ,2898
+1159,32.0,Male,  OCD ,5.0,5,9,9.0,no,3313
+1144,33.0,Male  ,Anxiety,1.0,7,9,5.0,yes,3178
+1274,68.0,Female  ,Depression  ,1.0,2,10,9.0,  Yes ,2949
+1060,44.0,Female,Depression,2.0,4,7,1.0,  No ,2018
+1203,23.0,  Female ,OCD  ,4.0,6,16,9.0,yes,3773
+1423,61.0,Male,  Bipolar ,2.0,5,22,9.0,No,3601
+1209,40.0,  Female ,,2.0,7,16,9.0,yes,4017
+1464,55.0,Male  ,DEPRESSION,7.0,3,12,14.0,NO,3805
+1124,51.0,Male,ANXIETY,4.0,3,16,4.0,,2715
+1312,68.0,FEMALE,OCD  ,6.0,4,21,4.0,Yes  ,3390
+1017,24.0,Female  ,Depression  ,10.0,3,18,1.0,Yes  ,2994
+1225,69.0,FEMALE,Depression  ,3.0,1,9,10.0,no,2549
+1458,60.0,MALE,ANXIETY,3.0,8,24,5.0,No  ,3774
+1230,18.0,Female,Anxiety  ,4.0,6,9,7.0,No,3078
+1309,25.0,  Male ,ocd,10.0,5,3,9.0,YES,3678
+1480,67.0,Female,Anxiety  ,3.0,6,17,3.0,No,2908
+1445,48.0,  Female ,bipolar,3.0,6,17,0.0,YES,2785
+1344,50.0,female,Anxiety,4.0,7,11,5.0,No,3093
+1403,40.0,Female,BIPOLAR,2.0,2,20,11.0,YES,3701
+1098,44.0,female,depression,8.0,7,16,0.0,no,2832
+1126,53.0,  Female ,  Depression ,10.0,8,3,9.0,Yes,4300
+1062,43.0,Female,Depression,8.0,5,6,6.0,No,3020
+1082,31.0,Male  ,OCD,10.0,2,14,3.0,Yes,2930
+1091,20.0,male,  Anxiety ,5.0,1,1,7.0,yes,2483
+1325,60.0,Female  ,  Anxiety ,10.0,1,15,6.0,Yes  ,3235
+1386,20.0,  Male ,Depression,10.0,8,24,4.0,No  ,4081
+1057,60.0,Male,depression,8.0,5,3,8.0,No  ,3134
+1020,42.0,Male  ,DEPRESSION,5.0,7,23,0.0,Yes  ,3435
+1327,48.0,Male,  Bipolar ,3.0,5,13,10.0,Yes  ,3581
+1247,67.0,FEMALE,OCD  ,3.0,3,23,4.0,YES,3102
+1138,68.0,Male  ,Depression  ,4.0,6,18,6.0,NO,3439
+1317,56.0,  Male ,Bipolar  ,4.0,2,22,4.0,No  ,2802
+1035,59.0,FEMALE,,3.0,3,3,5.0,Yes  ,2383
+1297,26.0,MALE,  Anxiety ,7.0,5,19,11.0,Yes,4273
+1139,67.0,MALE,OCD,2.0,5,3,14.0,  No ,3629
+1255,65.0,FEMALE,Bipolar,9.0,4,6,5.0,Yes  ,3095
+1077,50.0,Male  ,OCD,8.0,4,5,9.0,Yes  ,3476
+1448,51.0,Female  ,anxiety,5.0,8,19,1.0,  No ,3185
+1027,69.0,Female,Anxiety,4.0,3,8,5.0,  No ,2356
+1289,37.0,  Male ,Anxiety,2.0,6,6,14.0,NO,3882
+1044,26.0,  Male ,bipolar,10.0,3,24,2.0,NO,2996
+1097,55.0,male,Anxiety,5.0,5,3,5.0,YES,2844
+1084,63.0,MALE,Bipolar  ,1.0,2,11,0.0,yes,1824
+1253,28.0,Female,Depression,6.0,1,5,9.0,Yes,2923
+1367,64.0,Male  ,BIPOLAR,5.0,1,18,1.0,no,2073
+1186,42.0,Female  ,OCD,6.0,7,12,0.0,YES,2985
+1074,37.0,MALE,Anxiety  ,10.0,1,9,6.0,  Yes ,2865
+1374,19.0,  Male ,OCD,10.0,2,11,10.0,  No ,3312
+1249,22.0,Male  ,  Bipolar ,10.0,5,3,11.0,Yes,3821
+1407,30.0,MALE,Anxiety,5.0,7,19,7.0,yes,4195
+1402,60.0,male,Bipolar,6.0,1,11,2.0,Yes,2387
+1248,44.0,female,depression,10.0,5,8,10.0,Yes,3947
+1393,22.0,  Female ,Anxiety  ,4.0,5,10,4.0,NO,2760
+1234,60.0,  Male ,anxiety,1.0,1,4,11.0,No  ,2456
+1272,41.0,male,bipolar,3.0,1,8,1.0,NO,1379
+1435,40.0,Male,,9.0,8,21,0.0,No  ,3214
+1137,39.0,FEMALE,Anxiety,3.0,7,20,0.0,no,2829
+1431,33.0,Female  ,  Depression ,8.0,4,22,5.0,No  ,3451
+1296,40.0,Male,Depression,6.0,5,18,10.0,yes,4092
+1050,19.0,male,Bipolar,3.0,8,18,14.0,Yes,4873
+1208,45.0,Female  ,  Anxiety ,3.0,7,15,3.0,Yes,3433
+1032,46.0,Male  ,Depression  ,8.0,2,1,5.0,NO,2490
+1492,37.0,male,DEPRESSION,9.0,6,19,8.0,Yes,4329
+1133,20.0,Male  ,bipolar,1.0,8,6,,Yes,4027
+1051,25.0,  Male ,  OCD ,5.0,8,12,14.0,Yes,4832
+1239,62.0,MALE,  Anxiety ,8.0,1,7,3.0,  Yes ,2231
+1053,68.0,Male,Anxiety,10.0,4,15,8.0,  No ,3584
+1081,45.0,  Female ,OCD,1.0,6,5,14.0,yes,3865
+1451,59.0,Female,bipolar,,1,21,9.0,No  ,3307
+1032,46.0,Male  ,Depression  ,8.0,2,1,5.0,NO,2490
+1122,49.0,FEMALE,depression,10.0,6,8,13.0,  Yes ,4387
+1212,35.0,Male  ,anxiety,3.0,8,22,4.0,NO,3461
+1352,39.0,Female,OCD,2.0,3,24,2.0,  Yes ,2680
+1455,20.0,Male,anxiety,6.0,7,6,4.0,YES,3284
+1303,58.0,  Female ,anxiety,3.0,5,17,5.0,Yes,3455
+1197,59.0,FEMALE,  Depression ,3.0,1,7,7.0,Yes,2729
+1089,54.0,  Male ,Depression,9.0,5,19,7.0,  No ,3776
+1326,61.0,Female  ,ANXIETY,,8,20,11.0,no,4729
+1324,65.0,Female  ,  Depression ,9.0,4,17,5.0,yes,3595
+1256,36.0,Female,Anxiety,1.0,1,21,3.0,  Yes ,2598
+1381,67.0,Female,ocd,2.0,8,11,0.0,  Yes ,2899
+1034,69.0,  Female ,Anxiety  ,3.0,5,19,9.0,  No ,3361
+1039,35.0,female,depression,9.0,6,11,13.0,Yes  ,4503
+1360,23.0,female,OCD,9.0,1,10,9.0,yes,3212
+1052,44.0,  Female ,Bipolar,2.0,2,12,1.0,no,1782
+1364,59.0,Male,BIPOLAR,3.0,2,3,11.0,yes,3116
+1427,33.0,  Male ,OCD  ,6.0,6,17,10.0,yes,4213
+1261,34.0,female,Bipolar,7.0,3,23,5.0,no,3338
+1103,51.0,male,Anxiety,7.0,2,19,3.0,Yes  ,2941
+1196,37.0,Female  ,bipolar,2.0,3,10,8.0,No,2786
+1168,27.0,Male,Depression  ,7.0,5,12,4.0,No,2784
+1294,21.0,Female,bipolar,7.0,8,10,7.0,no,3555
+1117,47.0,  Male ,anxiety,3.0,6,3,9.0,YES,3440
+1125,46.0,female,ANXIETY,5.0,7,15,14.0,  No ,4464
+1405,29.0,Male,ocd,5.0,1,11,12.0,yes,3451
+1219,64.0,Male  ,anxiety,8.0,5,3,1.0,Yes  ,2481
+1288,63.0,FEMALE,  Bipolar ,4.0,3,17,8.0,no,3275
+1320,20.0,FEMALE,ANXIETY,2.0,4,18,3.0,No  ,2613
+1048,20.0,  Female ,,8.0,4,10,9.0,,3425
+1214,48.0,female,  Depression ,7.0,1,3,0.0,No,1436
+1048,20.0,  Female ,,8.0,4,10,9.0,,3425
+1096,46.0,Female  ,depression,6.0,7,20,12.0,NO,4355
+1434,62.0,  Female ,depression,4.0,7,5,6.0,Yes,3352
+1163,57.0,  Female ,ANXIETY,7.0,1,11,3.0,  Yes ,2428
+1264,47.0,MALE,OCD  ,7.0,3,6,0.0,yes,2311
+1361,65.0,female,  Anxiety ,10.0,4,1,3.0,no,2308
+1076,18.0,Female  ,  Depression ,2.0,3,15,10.0,YES,3551
+1467,42.0,female,ocd,6.0,1,5,12.0,  Yes ,3267
+1300,67.0,female,OCD,2.0,4,3,10.0,yes,3041
+1023,35.0,male,OCD,5.0,6,21,3.0,Yes,3571
+1073,55.0,Male,anxiety,2.0,3,3,8.0,Yes,2785
+1494,24.0,female,OCD,9.0,6,2,1.0,YES,2750
+1016,60.0,Female  ,BIPOLAR,3.0,2,14,14.0,Yes  ,3786
+1169,37.0,  Male ,DEPRESSION,8.0,4,8,2.0,Yes  ,2847
