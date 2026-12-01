@@ -1,0 +1,17 @@
+streamlit
+joblib
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+xgboost
+tensorflow
+langchain
+langchain-community
+langchain-chroma
+langchain-openai
+langchain-text-splitters
+chromadb
+fastembed
+python-dotenv
