@@ -4,7 +4,7 @@ from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import StandardScaler
 from sklearn.metrics import mean_absolute_error, r2_score
 
-df = pd.read_csv("cleaned_therapy_fee_data.csv")
+df = pd.read_csv("deep_learning/cleaned_therapy_fee_data.csv")
 x = df.drop(["PATIENT_ID", "AMOUNT"], axis=1)
 y = df[["AMOUNT"]]
 
